@@ -1,19 +1,104 @@
 proxies:
-- name: 🇹🇼 台湾6| RIPAOJIEDIAN
-  server: se1.tw.fastline0927.com
+- name: 🇷🇺 RU VLESS-26 | FREE-NODES
+  server: 48.102.213.255
   port: 443
   type: vless
-  uuid: 9a5548a6-411f-40b0-884f-546e30771741
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  tls: true
+  alpn:
+  - h2
+  servername: ru1.meowcat.me
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /3d1dff6cb6b2
+    host: ru1.meowcat.me
+    mode: auto
+  udp: true
+- name: 欧盟
+  server: bdc5a0t.lt3.h1clayd.click
+  port: 443
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇺🇸 US VLESS-31 | FREE-NODES
+  server: 164.5.225.118
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
-    short-id: 6421c05faa2eddd7
-  servername: www.apple.com
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+  servername: 16b245t.us15.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇩🇪 DE VLESS-09 | FREE-NODES
+  server: 3e043ex.de40.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
+    short-id: 8c69d2534718cd95
+  servername: 3e043ex.de40.hopnode.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /9af41b71538f
+    host: 3e043ex.de40.hopnode.icu
+    mode: auto
+  udp: true
+- name: 🇫🇷 FR VLESS-12 | FREE-NODES
+  server: us-tube-01.kolhoz.fuck-rkn.xyz
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇸🇬 VLESS-SG-7... 1
+- name: 🇩🇪 DE VLESS-23 | FREE-NODES
+  server: 92.243.74.21
+  port: 443
+  type: vless
+  uuid: b4887bab-f981-43d3-8d74-43390cc7bc10
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
+  servername: gm2.omgcloud.ru
+  client-fingerprint: edge
+  network: tcp
+  udp: true
+- name: 🇫🇷 FR VLESS-03 | FREE-NODES
+  server: 104.224.47.81
+  port: 443
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: crops-video.download
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇸🇬 VLESS-SG-7
   server: 162.159.152.4
   port: 443
   type: vless
@@ -26,146 +111,86 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
   udp: true
-- name: 🇲🇾 马来西亚| RIPAOJIEDIAN
-  server: 156.59.62.115
+- name: 未知 VLESS-02 | FREE-NODES
+  server: 196.196.148.227
   port: 443
   type: vless
-  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 XEROX
+  server: 13.141.36.121
+  port: 443
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇺🇸 US VLESS-33 | FREE-NODES
+  server: 164.5.225.119
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI
-    short-id: 7a42cb565ee4630a
-  servername: www.apple.com
-  client-fingerprint: chrome
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+  servername: 16b245t.us15.safetunn.shop
+  client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇰🇷 韩国| RIPAOJIEDIAN-1A
-  server: se1.kr.fastline0927.com
+- name: 🇯🇵 JP VLESS-27 | FREE-NODES
+  server: 104.18.32.1
   port: 443
   type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇨🇭 瑞士
-  server: 194.147.173.117
-  port: 443
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  servername: uk1.connectsuite.org
+  servername: vless.kingdudu.top
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdn-cgi/ws
+    path: /vless-cf-ws
     headers:
-      Host: uk1.connectsuite.org
+      Host: vless.kingdudu.top
   udp: true
-- name: 🇹🇼 台湾5| RIPAOJIEDIAN-1A
-  server: xw1.tw.fastline0927.com
+- name: 🇺🇸 美国
+  server: a8083et.de21.nodegate.club
   port: 443
   type: vless
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: dabd7ab0701e8e66
-  servername: www.hdtou.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港| RIPAOJIEDIAN-1A
-  server: 103.103.245.195
-  port: 443
-  type: vless
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: f31ed813a822380e
-  servername: www.vollcloud.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇹🇼 台湾8| RIPAOJIEDIAN
-  server: xw600.tw.fastinterbf.com
-  port: 443
-  type: vless
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: 7dfc093ffd580612
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇪🇪 爱沙尼亚
-  server: 196.196.148.85
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   tls: true
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+    short-id: 39496c3904d5ab31
+  servername: a8083et.de21.nodegate.club
+  client-fingerprint: ios
   network: tcp
   udp: true
-- name: 🇹🇼 台湾1| RIPAOJIEDIAN
-  server: sky2.tw.fastline0927.com
-  port: 443
-  type: vless
-  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
-    short-id: dd15c2dcc096ae67
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇪 瑞典
-  server: 94.185.83.38
-  port: 443
-  type: vless
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇨 塞舌尔 2
-  server: 196.242.3.9
-  port: 443
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇳🇱 VLESS-NL-1... 9
+- name: 🇳🇱 VLESS-NL-1... 4
   server: nl.alpheratzz.org
+  port: 8443
+  type: vless
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  flow: xtls-rprx-vision
+  servername: api-v1-6b10251e.vmagnum.win
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇺🇸 美国 | USA 11
+  server: 196.240.125.230
   port: 8443
   type: vless
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
@@ -176,111 +201,6 @@ proxies:
   servername: api-v1-6b10251e.vmagnum.win
   client-fingerprint: firefox
   network: tcp
-  udp: true
-- name: VLESS-BY-1
-  server: 178.172.227.228
-  port: 14430
-  type: vless
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 178.172.227.228
-  udp: true
-- name: VLESS-1
-  server: gery.dimoby.ir
-  port: 80
-  type: vless
-  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
-  tls: false
-  network: ws
-  ws-opts:
-    path: /WEbSOCKLET
-    headers:
-      Host: gery.dimoby.ir
-  udp: true
-- name: VLESS-FI-1
-  server: 45.144.234.157
-  port: 14430
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-  udp: true
-- name: VLESS-SE-1... 1
-  server: 5.178.109.174
-  port: 14430
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-  udp: true
-- name: VLESS-BY-1... 2
-  server: 95.128.71.79
-  port: 14430
-  type: vless
-  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.128.71.79
-  udp: true
-- name: VLESS-3
-  server: 13.140.56.100
-  port: 14430
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-  udp: true
-- name: VLESS-4
-  server: 8.6.112.86
-  port: 8080
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-  udp: true
-- name: 🇩🇪 VLESS-DE-1... 9
-  server: 159.195.207.238
-  port: 49313
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  tls: false
-  network: tcp
-  udp: true
-- name: 🇫🇷 VLESS-FR-1
-  server: 138.124.70.41
-  port: 14430
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  tls: false
-  servername: 138.124.70.41
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
   udp: true
 - name: VLESS-AE-1
   server: 95.174.68.188
@@ -295,52 +215,8 @@ proxies:
     headers:
       Host: 95.174.68.188
   udp: true
-- name: VLESS-SE-1
-  server: 138.124.86.230
-  port: 48115
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 138-124-86-230-sslip-io
-  udp: true
-- name: VLESS-AE-1... 1
-  server: 84.235.244.108
-  port: 22573
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  tls: false
-  servername: uae.unixzone.us
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-  udp: true
-- name: VLESS-VN-1... 1
-  server: 150.95.109.109
-  port: 2086
-  type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  tls: false
-  network: tcp
-  udp: true
-- name: 🇰🇷 VLESS-KR-1
-  server: 152.69.226.63
-  port: 25555
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: VLESS-LK-6
-  server: 104.18.37.228
+- name: VLESS-10
+  server: 8.6.112.86
   port: 8080
   type: vless
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
@@ -359,6 +235,132 @@ proxies:
   tls: false
   network: tcp
   udp: true
+- name: 🇺🇸 美国 XEROX 2
+  server: 13.143.137.15
+  port: 31001
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
+    short-id: 5bc6cbb663c9561d
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: 🇰🇷 VLESS-KR-1
+  server: 152.69.226.63
+  port: 25555
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: VLESS-FI-1
+  server: 45.144.234.157
+  port: 14430
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+  udp: true
+- name: VLESS
+  server: 84.235.244.108
+  port: 22573
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  tls: false
+  servername: uae.unixzone.us
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+  udp: true
+- name: VLESS-BY-1... 2
+  server: 95.128.71.79
+  port: 14430
+  type: vless
+  uuid: 8cef7621-c6f0-486e-b51d-59c30c5b0b25
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.128.71.79
+  udp: true
+- name: VLESS-SE-1
+  server: 138.124.86.230
+  port: 48115
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 138-124-86-230-sslip-io
+  udp: true
+- name: VLESS-VN-1
+  server: 150.95.109.109
+  port: 2086
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  tls: false
+  network: tcp
+  udp: true
+- name: VLESS-LK-6
+  server: 104.18.37.228
+  port: 8080
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+  udp: true
+- name: 🇮🇳 VLESS-IN-1
+  server: 13.140.56.100
+  port: 14430
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+  udp: true
+- name: VLESS-BY-1
+  server: 178.172.227.228
+  port: 14430
+  type: vless
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 178.172.227.228
+  udp: true
+- name: VLESS-5
+  server: 159.195.207.238
+  port: 49313
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  tls: false
+  network: tcp
+  udp: true
 - name: 🇸🇬 VLESS-SG-3
   server: 104.18.109.147
   port: 2052
@@ -371,330 +373,44 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
   udp: true
-- name: 🇹🇼 台湾 | TWN
-  server: t2w2t2w2.bpca2026.top
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: t2w2t2w2.bpca2026.top
-  skip-cert-verify: true
+- name: VLESS-SE-1... 1
+  server: 5.178.109.174
+  port: 14430
+  type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  tls: false
   network: ws
   ws-opts:
-    path: /images
+    path: /vless
     headers:
-      Host: t2w2t2w2.bpca2026.top
+      Host: 5.178.109.174
   udp: true
-- name: 🇺🇸 美国 | USA
-  server: 159.195.76.131
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇺🇸 美国 | USA 10
-  server: 45.192.200.133
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇭🇰 HK TROJAN-02 | FREE-NODES
-  server: 43651efe.cf.877774.xyz
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-  udp: true
-- name: 🇹🇼 台湾 | TWN 2
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zhilegelian444.bpca2026.top
-  udp: true
-- name: 🇭🇰 香港 | HKG 3
-  server: 165.245.181.78
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-  udp: true
-- name: 🇬🇧 英国 | GBR
-  server: 88.218.92.205
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-  udp: true
-- name: 🇲🇾 马来西亚 | MYS
-  server: 64.226.100.119
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
-- name: 🇺🇸 美国 | USA 11
-  server: 35.78.169.69
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇲🇾 马来西亚 | MYS 5
-  server: 46.250.244.12
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
-- name: 🇲🇾 马来西亚 | MYS 3
-  server: 179.43.156.121
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
-- name: 🇭🇰 香港 | HKG 7
-  server: 141.98.41.28
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-  udp: true
-- name: 🇬🇧 英国 | GBR 2
-  server: 165.22.87.79
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 206.189.151.133
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-  udp: true
-- name: 🇺🇸 美国 | USA 4
-  server: 193.219.97.183
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇺🇸 美国 | USA 7
-  server: 141.98.41.29
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇺🇸 美国 | USA 21
-  server: 132.243.28.205
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇨🇦 加拿大 | CAN
-  server: 23.227.38.99
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇺🇸 美国 | USA 18
-  server: 104.248.153.206
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇬🇧 英国 | GBR 4
-  server: 77.239.98.161
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-  udp: true
-- name: 🇬🇧 GB TROJAN-01 | FREE-NODES
-  server: eukhost.com
-  port: 443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 0o3vr2n5k2.bpuk2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-  udp: true
-- name: 🇺🇸 美国 | USA 22
-  server: 47.250.81.46
-  port: 2087
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇭🇰 香港 | HKG 5
-  server: 91.99.169.165
+- name: 🇸🇬 TROJAN-SG 1
+  server: www.wto.org
   port: 8443
   type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  sni: jiangjc.pages.dev
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /images
+    path: /
     headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
+      Host: jiangjc.pages.dev
   udp: true
-- name: 🇺🇸 美国 | USA 12
-  server: 216.238.79.83
-  port: 8443
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-  udp: true
-- name: 🇭🇰 香港 | HKG 6
-  server: 179.255.123.150
+- name: 🇷🇺 RU-159.194.246.98-0548
+  server: 159.194.246.98
   port: 2053
   type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  udp: true
+- name: 🇬🇧 GB TROJAN-08 | FREE-NODES
+  server: 159.194.246.98
+  port: 2095
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
   udp: true
 - name: TROJAN
   server: 104.18.35.86
@@ -709,68 +425,41 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
   udp: true
-- name: 🇭🇰 香港 | HKG 4
-  server: 23.147.232.7
-  port: 2096
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-  udp: true
-- name: 🇲🇾 马来西亚 | MYS 2
-  server: 62.171.141.237
-  port: 2053
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-  udp: true
-- name: TROJAN-1
-  server: www.wto.org
-  port: 8443
-  type: trojan
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  sni: jiangjc.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
-  udp: true
-- name: 🇺🇸 US-157.254.38.210-2467
+- name: 🇺🇸 US-157.254.38.210-0234
   server: sclass-c2.catcat321.com
   port: 20003
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   udp: true
-- name: 🇹🇼 TW-台湾-US-美国-IPV4
-  server: sdf65h46wr.df6h451rh.xin
+- name: 🇺🇸 美国2| RIPAOJIEDIAN-1A
+  server: us014.fjolskylduoryggisverndar.com
   port: 443
   type: anytls
-  password: 0324fbc29561
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇭🇰 HK-香港-IPV4-1B
-  server: ibsdsf.df6h451rh.xin
+  sni: us014.fjolskylduoryggisverndar.com
+- name: 🇸🇬 新加坡| RIPAOJIEDIAN
+  server: sg001.fjolskylduoryggisverndar.com
   port: 443
   type: anytls
-  password: 2902c46c8493
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
+  sni: sg001.fjolskylduoryggisverndar.com
+- name: 🇬🇧 英国| RIPAOJIEDIAN
+  server: gb002.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: gb002.fjolskylduoryggisverndar.com
+- name: 🇭🇰 香港| RIPAOJIEDIAN-1A
+  server: hk002.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: hk002.fjolskylduoryggisverndar.com
 - name: 🇹🇼 台湾3| RIPAOJIEDIAN
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -779,7 +468,14 @@ proxies:
   udp: true
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇹🇼 TW-台湾-IPV4-1C
+- name: 🇩🇪 德国| RIPAOJIEDIAN
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: de004.fjolskylduoryggisverndar.com
+- name: 🇹🇼 TW-台湾-IPV4-1B
   server: rtifgjdr.df6h451rh.xin
   port: 443
   type: anytls
@@ -787,7 +483,56 @@ proxies:
   udp: true
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: 🇭🇰 HK-156.245.232.239-0303
+- name: 🇺🇸 美国| RIPAOJIEDIAN
+  server: us010.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: us010.fjolskylduoryggisverndar.com
+- name: RELAY-141.193.213.21-1770
+  server: 141.193.213.21
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+  udp: true
+- name: RELAY-141.193.213.20-1746
+  server: 141.193.213.20
+  port: 8443
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+  udp: true
+- name: 🇺🇸 US-172.232.173.175-1783
+  server: v53.emfast.top
+  port: 8881
+  type: vmess
+  uuid: afb659e0-ffab-471e-b682-696f8c5b3c47
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pull.free.video.10010.com
+  udp: true
+- name: 🇭🇰 HK-156.245.232.239-5727
   server: 156.245.232.239
   port: 35043
   type: vmess
@@ -799,41 +544,40 @@ proxies:
   ws-opts:
     path: /
   udp: true
-- name: 🇹🇼 台湾4| RIPAOJIEDIAN-1B
-  server: sky1.tw.fastline0927.com
+- name: 73 ONECLICKVPNKEYS
+  server: fi.alderfield.apruxdomain.xyz
   port: 443
   type: hysteria2
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  auth: YlijfGmWucFyK7CWFSvhzNw9
-  sni: sky1.tw.fastline0927.com
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi.alderfield.apruxdomain.xyz
+  udp: true
+- name: 🇩🇪 DE HY2-16 | FREE-NODES
+  server: 48.102.130.17
+  port: 443
+  type: hysteria2
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  auth: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+  udp: true
+- name: 🇩🇪 DE HY2-43 | FREE-NODES
+  server: 177.3.221.167
+  port: 443
+  type: hysteria2
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  auth: 26a4d668-904e-4fe9-874c-66860c593549
+  sni: de-reserv.alderfield.apruxdomain.xyz
   skip-cert-verify: true
   udp: true
-- name: 🇲🇾 马来西亚2| RIPAOJIEDIAN
-  server: 156.59.62.115
+- name: 11 ONECLICKVPNKEYS-1B
+  server: 31.58.118.183
   port: 443
   type: hysteria2
-  password: N1_cT1DWTo8QV5q0GckpOynd
-  auth: N1_cT1DWTo8QV5q0GckpOynd
-  sni: my.zen.fastline0927.com
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  auth: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
   udp: true
-- name: 🇸🇬 新加坡2| RIPAOJIEDIAN
-  server: 156.59.254.122
-  port: 443
-  type: hysteria2
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
-  auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  sni: sg.zen.fastline0927.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸 美国2| RIPAOJIEDIAN-1A
-  server: ra1.us.fastinterbf.com
-  port: 443
-  type: hysteria2
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  sni: ra1.us.fastinterbf.com
-  udp: true
-- name: OUTLINERELEASEDKEY 7
+- name: OUTLINERELEASEDKEY 5
   server: promo.betust.net
   port: 443
   type: hysteria2
@@ -841,56 +585,103 @@ proxies:
   auth: d4ca9415f0eac7897472e1e5b86d2e96
   skip-cert-verify: true
   udp: true
-- name: 🇹🇼 台湾7| RIPAOJIEDIAN
-  server: se1.tw.fastline0927.com
+- name: 69 ONECLICKVPNKEYS
+  server: se.alderfield.apruxdomain.xyz
   port: 443
   type: hysteria2
-  password: VY9hhRzFmJB5-lsWGx7BZwop
-  auth: VY9hhRzFmJB5-lsWGx7BZwop
-  sni: se1.tw.fastline0927.com
-  udp: true
-- name: 🇹🇼 台湾9| RIPAOJIEDIAN
-  server: xw600.tw.fastinterbf.com
-  port: 443
-  type: hysteria2
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  auth: APvw2anQUzbMc2SW8xa4dlyC
-  sni: xw600.tw.fastinterbf.com
-  udp: true
-- name: 🇰🇷 韩国2| RIPAOJIEDIAN-1B
-  server: kd1.kr.fastline0927.com
-  port: 443
-  type: hysteria2
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
-  auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  sni: kd1.kr.fastline0927.com
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: se.alderfield.apruxdomain.xyz
   skip-cert-verify: true
   udp: true
-- name: 🇰🇷 韩国2| RIPAOJIEDIAN-1A
-  server: se1.kr.fastline0927.com
+- name: 🇩🇪 德国 | DEU 1
+  server: 177.3.221.167
   port: 443
   type: hysteria2
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  sni: se1.kr.fastline0927.com
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
   udp: true
-- name: 🇹🇼 台湾4| RIPAOJIEDIAN-1A
-  server: sky2.tw.fastline0927.com
+- name: 96 ONECLICKVPNKEYS
+  server: 202.146.222.54
   port: 443
   type: hysteria2
-  password: kmFFq58o-3S3CApfRMdeNjnA
-  auth: kmFFq58o-3S3CApfRMdeNjnA
-  sni: sky2.tw.fastline0927.com
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  auth: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
   udp: true
-- name: VPSAVE 1
-  server: 2.27.23.242
+- name: 🇵🇱 PL-3|3.7MB S
+  server: pl-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  type: hysteria2
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  auth: 26a4d668-904e-4fe9-874c-66860c593549
+  sni: pl-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  udp: true
+- name: 62 ONECLICKVPNKEYS-1A
+  server: 177.202.65.183
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+  udp: true
+- name: 9 ONECLICKVPNKEYS
+  server: 201.58.182.202
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: nl.alderfield.apruxdomain.xyz
+  udp: true
+- name: 15 ONECLICKVPNKEYS
+  server: vpn-fr-001.fastervpn.world
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  auth: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+  udp: true
+- name: 66 ONECLICKVPNKEYS
+  server: se-reserv.alderfield.apruxdomain.xyz
   port: 443
   type: hysteria2
   password: 96c05d38-f509-4968-8970-4a11918983ec
   auth: 96c05d38-f509-4968-8970-4a11918983ec
   sni: se-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
   udp: true
-- name: CONFIGV2RAYNG
+- name: VPNBAZ
+  server: 50.7.38.243
+  port: 443
+  type: hysteria2
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  auth: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
+  skip-cert-verify: false
+  udp: true
+- name: VPSAVE 2
+  server: pl.alderfield.apruxdomain.xyz
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: pl.alderfield.apruxdomain.xyz
+  udp: true
+- name: VPSAVE
+  server: 179.254.94.184
+  port: 8443
+  type: hysteria2
+  password: 0b396097d052915ef304b40d2bda6a2d
+  auth: 0b396097d052915ef304b40d2bda6a2d
+  skip-cert-verify: true
+  udp: true
+- name: CONFIGV2RAYNG-1B
   server: 49.12.106.247
   port: 8443
   type: hysteria2
@@ -903,6 +694,15 @@ proxies:
   obfs: salamander
   obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
   udp: true
+- name: 🇷🇺 俄罗斯 | RUS 1
+  server: 103.88.243.142
+  port: 11592
+  type: hysteria2
+  password: 41edb44c8e
+  auth: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+  udp: true
 - name: VASL-BASHIM 1
   server: 128.254.186.113
   port: 13337
@@ -912,15 +712,30 @@ proxies:
   sni: mother-earth.fyi
   skip-cert-verify: false
   udp: true
-- name: OUTLINERELEASEDKEY 3
-  server: 128.254.186.190
-  port: 13337
+- name: OUTLINERELEASEDKEY
+  server: 91.211.27.231
+  port: 42848
   type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  alpn:
-  - h3
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  auth: 04920673-035c-410d-94e4-5b1469d3fb6f
+  skip-cert-verify: false
+  udp: true
+- name: 🇦🇺 AU-1|1.0MB S
+  server: 192.9.179.140
+  port: 51000
+  type: hysteria2
+  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
+  auth: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
+  sni: cn.cremedelamer.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇬🇧 英国 | GBR 1
+  server: 87.86.94.121
+  port: 62315
+  type: hysteria2
+  password: GINMlzqF714JjlUQCjeh1i4i
+  auth: GINMlzqF714JjlUQCjeh1i4i
+  skip-cert-verify: true
   udp: true
 - name: VASL-BASHIM
   server: 171.22.183.158
@@ -931,207 +746,361 @@ proxies:
   sni: 171.22.183.158
   skip-cert-verify: false
   udp: true
-- name: OUTLINERELEASEDKEY 4
+- name: 100 V2RAY-CONFIGS-POOLS
+  server: 176.122.142.220
+  port: 8444
+  type: hysteria2
+  password: AJ02ZEa6nTedX4HpVsdk
+  auth: AJ02ZEa6nTedX4HpVsdk
+  sni: www.lovelive-anime.jp
+  skip-cert-verify: true
+  udp: true
+- name: OUTLINERELEASEDKEY 3
   server: 128.254.186.38
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   sni: mother-earth.fyi
-  skip-cert-verify: false
   udp: true
-- name: OUTLINERELEASEDKEY 5
-  server: uk-tube-01.stre4m.net
+- name: OUTLINERELEASEDKEY 2
+  server: 128.254.186.190
   port: 13337
   type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   sni: mother-earth.fyi
-  skip-cert-verify: true
   alpn:
   - h3
   udp: true
-- name: 🇺🇸 US-173.244.56.6-0171
-  server: 173.244.56.6
+- name: 🇺🇸 US-43.110.53.59-0550
+  server: 43.110.53.59
   port: 443
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-cfb
+  password: amazonskr05
   udp: true
-- name: 🇩🇪 SS-DE-1624
-  server: 47.254.149.216
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇪🇸 ES-108.181.121.170-0247
-  server: 108.181.121.170
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇩🇪 SS-DE-1622
-  server: 47.254.170.95
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 SS-DE-4959
-  server: 47.254.128.109
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇬🇧 GB-141.98.101.179-0299
-  server: 141.98.101.179
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 GB-141.98.101.182-0300
-  server: 141.98.101.182
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇺🇸 US-15.204.247.244-0267
-  server: 15.204.247.244
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: 🇩🇪 SS-DE-1608
-  server: 89.127.4.161
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  udp: true
-- name: 🇬🇧 GB-141.98.101.181-0297
-  server: 141.98.101.181
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: SS-7
-  server: 102.37.156.224
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇺🇸 US-173.244.56.9-0177
-  server: 173.244.56.9
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 GB-82.38.31.162-0251
-  server: 82.38.31.162
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇺🇸 US-198.98.53.130-0291
-  server: 198.98.53.130
-  port: 443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
-  udp: true
-- name: 🇳🇱 NL-109.201.152.181-0194
-  server: 109.201.152.181
-  port: 443
-  type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 GB-141.98.101.178-0298
+- name: 🇬🇧 GB-141.98.101.178-0263
   server: 141.98.101.178
   port: 443
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🇯🇵 JP-84.247.155.196-0289
+- name: 🇬🇧 GB-82.38.31.162-0199
+  server: 82.38.31.162
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB-141.98.101.182-0264
+  server: 141.98.101.182
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇯🇵 JP-84.247.155.196-0258
   server: 84.247.155.196
   port: 443
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-- name: 🇺🇸 US-38.91.107.188-0207
-  server: 38.91.107.188
+- name: 🇬🇧 GB-141.98.101.179-0262
+  server: 141.98.101.179
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 GB-141.98.101.181-0265
+  server: 141.98.101.181
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇩🇪 SS-DE-1624... 2
+  server: 47.254.170.95
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 US-15.204.247.244-0216
+  server: 15.204.247.244
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 🇪🇸 ES-108.181.121.170-0190
+  server: 108.181.121.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇺🇸 US-198.98.53.130-0259
+  server: 198.98.53.130
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  udp: true
+- name: 🇩🇪 SS-DE-1624... 1
+  server: 47.254.128.109
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: SS-14
+  server: 102.37.156.224
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇳🇱 NL-109.201.152.181-0188
+  server: 109.201.152.181
+  port: 443
+  type: ss
+  cipher: aes-128-cfb
+  password: shadowsocks
+  udp: true
+- name: 🇺🇸 US-173.244.56.9-0121
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇩🇪 DE-德国-IPV4
+  server: 47.254.149.88
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇺🇸 US-173.244.56.6-5687
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇩🇪 DE SS-56 | FREE-NODES
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 DE SS-08 | FREE-NODES
+- name: 🇬🇧 GB-82.38.31.199-0215
+  server: 82.38.31.199
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: SS-ZA-1333
+  server: 102.133.165.160
+  port: 16233
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇩🇪 DE SS-50 | FREE-NODES
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.192-0138
+  server: 82.38.31.192
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US-169.197.142.68-0176
+  server: 169.197.142.68
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.190-0128
+  server: 82.38.31.190
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.202-0147
+  server: 82.38.31.202
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇨🇦 CA-51.222.136.236-0213
+  server: 51.222.136.236
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: CH-79.127.184.104-0208
+  server: 79.127.184.104
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE SS-52 | FREE-NODES
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-15.204.247.206-0294
-  server: 15.204.247.206
-  port: 4444
+- name: 🇪🇸 ES-5.188.181.201-0251
+  server: 5.188.181.201
+  port: 9001
   type: ss
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
   udp: true
-- name: 🇺🇸 US-185.230.230.18-0162
-  server: 185.230.230.18
+- name: 🇺🇸 US-38.91.107.188-0136
+  server: 38.91.107.188
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇯🇵 JP-168.138.205.100-0275
-  server: 168.138.205.100
+- name: AE-151.241.19.29-0120
+  server: 151.241.19.29
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 JP-168.138.205.100-0231
+  server: jpa.123069.xyz
   port: 53758
   type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
   udp: true
-- name: 🇳🇱 NL-7|4.5MB S
-  server: 213.176.16.147
-  port: 1080
+- name: 🇬🇧 GB-82.110.60.9-0148
+  server: 82.110.60.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.35-0197
+  server: 82.38.31.35
+  port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇬🇧 GB-82.38.31.213-0186
-  server: 82.38.31.213
+- name: 🇬🇧 GB-94.156.250.148-0253
+  server: 94.156.250.148
+  port: 7001
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: 🇸🇬 SG-68.183.227.4-5681
+  server: 68.183.227.4
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇬🇧 GB-146.70.61.37-5639
+  server: 146.70.61.37
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇩🇪 DE SS-48 | FREE-NODES
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.194-0131
+  server: 82.38.31.194
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇨🇦 CA-51.222.12.127-0343
-  server: 51.222.12.127
-  port: 445
+- name: 🇺🇸 US-15.204.246.132-0228
+  server: 15.204.246.132
+  port: 7307
   type: ss
   cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
+  password: FoOiGlkAA9yPEGP
   udp: true
-- name: 🇩🇪 DE-57.129.113.16-0323
-  server: 57.129.113.16
-  port: 8388
+- name: 🇬🇧 GB-82.38.31.216-0134
+  server: 82.38.31.216
+  port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.193-0164
+  server: 82.38.31.193
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.189-0144
+  server: 82.38.31.189
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.61-0205
+  server: 82.38.31.61
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇸🇬 SG-149.88.106.74-0186
+  server: 149.88.106.74
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.62-0206
+  server: 82.38.31.62
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 US-216.106.178.169-0175
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 SS-US-1620
   server: 23.230.52.119
@@ -1140,232 +1109,309 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   udp: true
-- name: 🇬🇧 GB-185.176.206.9-0174
-  server: 185.176.206.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0279
-  server: 5.188.181.201
-  port: 9054
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-  udp: true
-- name: 🇬🇧 GB-82.38.31.219-0287
-  server: 82.38.31.219
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇫🇷 FR-167.17.64.175-0260
-  server: 167.17.64.175
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.128.66.32-0201
-  server: 38.128.66.32
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.194-0191
-  server: 82.38.31.194
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: AT-152.53.1.57-0274
-  server: 152.53.1.57
-  port: 8388
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇩🇪 DE SS-11 | FREE-NODES
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 KR-211.233.33.228-0302
-  server: 211.233.33.228
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  udp: true
-- name: 🇩🇪 DE SS-03 | FREE-NODES
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: SS-8
-  server: 102.133.165.160
-  port: 16233
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
-- name: 🇩🇪 DE SS-07 | FREE-NODES
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-142.202.51.22-0240
-  server: 142.202.51.22
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 CA-137.184.174.93-0242
-  server: 137.184.174.93
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸 US-169.197.142.68-0170
-  server: 169.197.142.68
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-172.111.38.72-0232
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-15.204.246.108-0272
-  server: 15.204.246.108
-  port: 8881
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: AE-151.241.19.36-0173
-  server: 151.241.19.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.212-0179
-  server: 82.38.31.212
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇩🇪 DE SS-09 | FREE-NODES
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-38.114.120.221-0248
+- name: 🇬🇧 GB-38.114.120.221-0193
   server: 38.114.120.221
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.48-0257
+- name: 🇬🇧 GB-82.38.31.48-0202
   server: 82.38.31.48
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇺🇸 US-15.204.233.41-0269
-  server: 15.204.233.41
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇬🇧 GB-198.244.201.129-0255
-  server: 198.244.201.129
+- name: 🇩🇪 DE SS-47 | FREE-NODES
+  server: 202.50.253.45
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 DE SS-10 | FREE-NODES
+- name: 🇺🇸 US-167.88.63.99-0126
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 CA-51.222.141.125-0230
+  server: 51.222.141.125
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇬🇧 GB-82.38.31.179-0135
+  server: 82.38.31.179
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇩🇪 DE SS-54 | FREE-NODES
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.66-0252
-  server: 82.38.31.66
+- name: 🇩🇪 DE SS-53 | FREE-NODES
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-138.199.42.68-0179
+  server: 138.199.42.68
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇬🇧 GB-82.38.31.213-0145
+  server: 82.38.31.213
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇪🇸 ES-5.188.181.201-0331
+- name: 🇬🇧 GB-82.38.31.184-0169
+  server: 82.38.31.184
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US-38.91.100.39-0173
+  server: 38.91.100.39
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.22.17.129-0124
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.212-0167
+  server: 82.38.31.212
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 NL-193.29.139.147-0142
+  server: 193.29.139.147
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.191-0151
+  server: 82.38.31.191
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇯🇵 JP-168.138.205.100-0249
+  server: 168.138.205.100
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇸🇬 SG-149.88.106.73-0183
+  server: 149.88.106.73
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 SG-149.88.107.47-0181
+  server: 149.88.107.47
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-193.151.160.9-0122
+  server: 193.151.160.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 CA-137.184.174.93-0187
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇬🇧 GB-82.38.31.178-0232
+  server: 82.38.31.178
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-142.202.51.22-0219
+  server: 142.202.51.22
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-167.17.64.27-0198
+  server: 167.17.64.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-23.150.152.38-0191
+  server: 23.150.152.38
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: CH-23.166.88.127-0214
+  server: 23.166.88.127
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-193.151.160.18-0117
+  server: 193.151.160.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.128.66.32-0209
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.214-0141
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇫🇷 FR-167.17.64.175-0195
+  server: 167.17.64.175
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-185.176.206.9-0123
+  server: 185.176.206.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 ES-5.188.181.201-0237
   server: 5.188.181.201
   port: 9011
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
   udp: true
-- name: 🇬🇧 GB-82.38.31.187-0204
-  server: 82.38.31.187
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-95.215.201.18-0210
-  server: 95.215.201.18
+- name: 🇩🇪 DE SS-49 | FREE-NODES
+  server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.199-0292
-  server: 82.38.31.199
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.207-0223
-  server: 82.38.31.207
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-38.121.43.225-0168
-  server: 38.121.43.225
+- name: 🇺🇸 US-193.151.163.18-0115
+  server: 193.151.163.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-38.121.43.18-0189
-  server: 38.121.43.18
+- name: 🇬🇧 GB-82.38.31.217-0137
+  server: 82.38.31.217
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US-162.251.62.31-0159
+  server: 162.251.62.31
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-198.244.201.129-0196
+  server: 198.244.201.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-149.40.57.138-0146
+  server: 149.40.57.138
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.205-0155
+  server: 82.38.31.205
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇫🇷 FR-167.17.64.22-0180
+  server: 167.17.64.22
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-45.86.51.18-0114
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-185.230.230.18-0113
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-15.204.246.108-0220
+  server: 15.204.246.108
+  port: 8881
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: CH-186.190.215.251-0172
+  server: 186.190.215.251
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -1378,250 +1424,103 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   udp: true
-- name: 🇨🇦 SS-CA-1558
-  server: 51.222.200.165
-  port: 5000
-  type: ss
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  udp: true
-- name: 🇬🇧 GB-82.38.31.180-0181
-  server: 82.38.31.180
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.214-0219
-  server: 82.38.31.214
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.35-0258
-  server: 82.38.31.35
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇺🇸 US-193.151.163.18-0164
-  server: 193.151.163.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0342
-  server: 5.188.181.201
-  port: 9040
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-  udp: true
-- name: 🇺🇸 US-45.86.51.18-0163
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0282
-  server: 5.188.181.201
-  port: 9037
-  type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-  udp: true
-- name: 🇳🇱 NL-193.29.139.223-0216
-  server: 193.29.139.223
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-15.204.247.124-0278
-  server: 15.204.247.124
-  port: 2375
-  type: ss
-  cipher: aes-256-gcm
-  password: faBAoD54k87UJG7
-  udp: true
-- name: 🇺🇸 US-149.40.57.138-0182
-  server: 149.40.57.138
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-149.88.107.47-0239
-  server: 149.88.107.47
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-38.22.17.219-0224
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-84.20.27.183-0165
+- name: 🇺🇸 US-84.20.27.183-0116
   server: 84.20.27.183
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-137.184.89.151-0262
-  server: 137.184.89.151
+- name: 🇺🇸 US-38.121.43.231-0129
+  server: 38.121.43.231
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.208-0199
+- name: 🇬🇧 GB-178.83.185.156-0207
+  server: 178.83.185.156
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇯🇵 SS-JP-1624
+  server: 47.245.40.193
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇩🇪 DE SS-51 | FREE-NODES
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-149.40.57.133-0178
+  server: 149.40.57.133
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.203-0140
+  server: 82.38.31.203
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US-172.111.36.123-0127
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 JP-84.247.155.196-0257
+  server: 84.247.155.196
+  port: 80
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇬🇧 GB-82.38.31.208-0133
   server: 82.38.31.208
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇪🇸 ES-5.188.181.201-0317
-  server: 5.188.181.201
-  port: 9027
+- name: 🇺🇸 US-149.40.57.134-0157
+  server: 149.40.57.134
+  port: 19999
   type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.184-0205
-  server: 82.38.31.184
-  port: 8080
+- name: AT-152.53.1.57-0224
+  server: 152.53.1.57
+  port: 8388
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇪🇸 ES-5.188.181.201-5255
-  server: 5.188.181.201
-  port: 9003
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-  udp: true
-- name: CH-23.166.88.127-0263
-  server: 23.166.88.127
-  port: 19999
+- name: 🇨🇦 SS-CA-1546
+  server: 51.222.155.113
+  port: 5601
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: Y6R9pAtvxxzmGC
   udp: true
-- name: 🇬🇧 GB-82.38.31.192-0226
-  server: 82.38.31.192
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇦 CA-51.222.141.125-0273
-  server: 51.222.141.125
-  port: 445
-  type: ss
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇬🇧 GB-82.38.31.181-0222
-  server: 82.38.31.181
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-167.88.63.99-0176
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: SE-138.199.55.243-0241
-  server: 138.199.55.243
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US-216.106.178.169-0178
-  server: 216.106.178.169
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.216-0203
-  server: 82.38.31.216
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-38.22.17.129-0169
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 NL-193.29.139.198-0192
-  server: 193.29.139.198
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇫🇷 FR-23.162.152.22-0234
-  server: 23.162.152.22
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.202-0214
-  server: 82.38.31.202
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-38.91.100.39-0230
-  server: 38.91.100.39
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-68.183.227.4-0246
-  server: 68.183.227.4
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇬🇧 GB-82.38.31.62-0259
-  server: 82.38.31.62
+- name: 🇬🇧 GB-82.38.31.46-0201
+  server: 82.38.31.46
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB-82.38.31.203-0187
-  server: 82.38.31.203
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: SS-IT-1597
   server: 185.164.175.81
@@ -1630,404 +1529,240 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-94.156.250.148-0333
-  server: 94.156.250.148
-  port: 7001
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-  udp: true
-- name: 🇳🇱 NL-193.29.139.147-0228
-  server: 193.29.139.147
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.217-0190
-  server: 82.38.31.217
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇫🇷 FR-167.17.64.27-0250
-  server: 167.17.64.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.191-0233
-  server: 82.38.31.191
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-138.197.89.234-0566
-  server: 138.197.89.234
-  port: 28960
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.218-0277
-  server: 82.38.31.218
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-38.121.43.231-0175
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-149.88.107.74-0197
-  server: 149.88.107.74
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 SG-149.88.106.73-0238
-  server: 149.88.106.73
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 FR-172.99.189.142-0236
-  server: 172.99.189.142
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: CH-79.127.184.104-0283
-  server: 79.127.184.104
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.179-0215
-  server: 82.38.31.179
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.38.31.61-0256
-  server: 82.38.31.61
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇫🇷 FR-38.109.228.110-0243
-  server: 38.109.228.110
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.178-0326
-  server: 82.38.31.178
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇨🇦 CA-51.222.136.236-0266
-  server: 51.222.136.236
-  port: 8882
-  type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇺🇸 US-149.40.57.133-0245
-  server: 149.40.57.133
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.47-0261
-  server: 82.38.31.47
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇫🇷 FR-167.17.64.22-0235
-  server: 167.17.64.22
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.46-0253
-  server: 82.38.31.46
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇯🇵 JP-84.247.155.196-0286
-  server: 84.247.155.196
-  port: 80
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇬🇧 GB-82.38.31.210-0206
-  server: 82.38.31.210
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-198.244.202.215-0244
-  server: 198.244.202.215
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: SS-3
-  server: 47.245.40.193
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇺🇸 US-15.204.246.132-0271
-  server: 15.204.246.132
-  port: 7307
-  type: ss
-  cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
-  udp: true
-- name: 🇺🇸 US-172.111.36.123-0172
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-178.83.185.156-0254
-  server: 178.83.185.156
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇳🇱 NL-193.29.139.168-0185
-  server: 193.29.139.168
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-- name: AE-151.241.19.29-0180
-  server: 151.241.19.29
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.189-0221
-  server: 82.38.31.189
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇩🇪 DE SS-05 | FREE-NODES
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE SS-12 | FREE-NODES
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 RU-130.49.189.158-0296
-  server: 130.49.189.158
-  port: 43558
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0288
-  server: 5.188.181.201
-  port: 9030
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-  udp: true
-- name: 🇩🇪 DE SS-04 | FREE-NODES
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0314
-  server: 5.188.181.201
-  port: 9025
-  type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
-  udp: true
-- name: 🇺🇸 US-193.151.160.18-0167
-  server: 193.151.160.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.205-0183
-  server: 82.38.31.205
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB-82.110.60.9-0218
-  server: 82.110.60.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-146.70.61.37-0310
-  server: 146.70.61.37
-  port: 8080
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇪🇸 ES-5.188.181.201-0330
-  server: 5.188.181.201
-  port: 9031
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-  udp: true
-- name: 🇬🇧 GB-82.38.31.206-0213
-  server: 82.38.31.206
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇩🇪 DE SS-06 | FREE-NODES
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.190-0217
-  server: 82.38.31.190
-  port: 8080
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 US-162.251.62.31-0229
-  server: 162.251.62.31
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.186-0188
+- name: 🇬🇧 GB-82.38.31.186-0132
   server: 82.38.31.186
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇯🇵 JP-168.138.205.100-0270
-  server: jpa.123069.xyz
-  port: 53758
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 🇸🇬 SG-149.88.106.74-0237
-  server: 149.88.106.74
+- name: SE-138.199.55.243-0182
+  server: 138.199.55.243
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: CH-186.190.215.251-0227
-  server: 186.190.215.251
+- name: AE-151.241.19.36-0130
+  server: 151.241.19.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US-23.150.152.38-0225
-  server: 23.150.152.38
+- name: 🇫🇷 FR-38.109.228.110-0184
+  server: 38.109.228.110
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 GB-82.38.31.193-0231
-  server: 82.38.31.193
+- name: 🇺🇸 US-38.121.43.225-0118
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.180-0139
+  server: 82.38.31.180
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇬🇧 GB-82.38.31.49-0249
+- name: 🇬🇧 GB-82.38.31.207-0165
+  server: 82.38.31.207
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-82.38.31.49-0204
   server: 82.38.31.49
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇺🇸 US-149.40.57.134-0193
-  server: 149.40.57.134
-  port: 19999
+- name: 🇺🇸 US-15.204.233.41-0218
+  server: 15.204.233.41
+  port: 8882
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: kDWvXYZoTBcGkC4
   udp: true
-- name: 🇺🇸 US-193.151.160.9-0166
-  server: 193.151.160.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 GB-82.38.31.176-0280
-  server: 82.38.31.176
+- name: 🇬🇧 GB-82.38.31.206-0149
+  server: 82.38.31.206
   port: 8080
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇪🇸 ES-5.188.181.201-0281
-  server: 5.188.181.201
-  port: 9019
+- name: 🇬🇧 GB-82.38.31.66-0200
+  server: 82.38.31.66
+  port: 8080
   type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇫🇷 FR-172.99.189.142-0194
+  server: 172.99.189.142
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 SS-CA-1559... 1
+  server: 51.79.85.185
+  port: 8118
+  type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  udp: true
+- name: 🇺🇸 US-137.184.89.151-0210
+  server: 137.184.89.151
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-193.29.139.168-0150
+  server: 193.29.139.168
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: 🇬🇧 GB-82.38.31.47-0203
+  server: 82.38.31.47
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 US-172.111.38.72-0185
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL-193.29.139.198-0168
+  server: 193.29.139.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB-198.244.202.215-0192
+  server: 198.244.202.215
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.187-0125
+  server: 82.38.31.187
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: SS
+  server: 130.49.189.158
+  port: 43558
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇩🇪 DE SS-55 | FREE-NODES
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-95.215.201.18-0112
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-138.197.89.234-0242
+  server: 138.197.89.234
+  port: 28960
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 🇸🇬 SG-149.88.107.74-0174
+  server: 149.88.107.74
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 SS-DE-1592
+  server: 57.129.113.16
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇨🇦 CA-51.222.12.127-0225
+  server: 51.222.12.127
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇬🇧 GB-82.38.31.210-0272
+  server: 82.38.31.210
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 US-38.22.17.219-0170
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-38.121.43.18-0119
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 FR-23.162.152.22-0177
+  server: 23.162.152.22
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB-82.38.31.181-0143
+  server: 82.38.31.181
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: T LM N L KMM
+  server: ssr2.762988.xyz
+  port: 33336
+  type: ssr
+  cipher: chacha20-ietf
+  password: dongtaiwang.com
+  protocol: auth_chain_a
+  obfs: tls1.2_ticket_auth
+  protocol-param: ''
+  obfs-param: ''
   udp: true
 proxy-groups:
 - name: 🚀 自动选择
@@ -2036,242 +1771,221 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies: &id001
-  - 🇹🇼 台湾6| RIPAOJIEDIAN
-  - 🇸🇬 VLESS-SG-7... 1
-  - 🇲🇾 马来西亚| RIPAOJIEDIAN
-  - 🇰🇷 韩国| RIPAOJIEDIAN-1A
-  - 🇨🇭 瑞士
-  - 🇹🇼 台湾5| RIPAOJIEDIAN-1A
-  - 🇭🇰 香港| RIPAOJIEDIAN-1A
-  - 🇹🇼 台湾8| RIPAOJIEDIAN
-  - 🇪🇪 爱沙尼亚
-  - 🇹🇼 台湾1| RIPAOJIEDIAN
-  - 🇸🇪 瑞典
-  - 🇸🇨 塞舌尔 2
-  - 🇳🇱 VLESS-NL-1... 9
-  - VLESS-BY-1
-  - VLESS-1
-  - VLESS-FI-1
-  - VLESS-SE-1... 1
-  - VLESS-BY-1... 2
-  - VLESS-3
-  - VLESS-4
-  - 🇩🇪 VLESS-DE-1... 9
-  - 🇫🇷 VLESS-FR-1
-  - VLESS-AE-1
-  - VLESS-SE-1
-  - VLESS-AE-1... 1
-  - VLESS-VN-1... 1
-  - 🇰🇷 VLESS-KR-1
-  - VLESS-LK-6
-  - VLESS-BY-1... 1
-  - 🇸🇬 VLESS-SG-3
-  - 🇹🇼 台湾 | TWN
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 10
-  - 🇭🇰 HK TROJAN-02 | FREE-NODES
-  - 🇹🇼 台湾 | TWN 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇬🇧 英国 | GBR
-  - 🇲🇾 马来西亚 | MYS
+  - 🇷🇺 RU VLESS-26 | FREE-NODES
+  - 欧盟
+  - 🇺🇸 US VLESS-31 | FREE-NODES
+  - 🇩🇪 DE VLESS-09 | FREE-NODES
+  - 🇫🇷 FR VLESS-12 | FREE-NODES
+  - 🇩🇪 DE VLESS-23 | FREE-NODES
+  - 🇫🇷 FR VLESS-03 | FREE-NODES
+  - 🇸🇬 VLESS-SG-7
+  - 未知 VLESS-02 | FREE-NODES
+  - 🇺🇸 美国 XEROX
+  - 🇺🇸 US VLESS-33 | FREE-NODES
+  - 🇯🇵 JP VLESS-27 | FREE-NODES
+  - 🇺🇸 美国
+  - 🇳🇱 VLESS-NL-1... 4
   - 🇺🇸 美国 | USA 11
-  - 🇲🇾 马来西亚 | MYS 5
-  - 🇲🇾 马来西亚 | MYS 3
-  - 🇭🇰 香港 | HKG 7
-  - 🇬🇧 英国 | GBR 2
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 21
-  - 🇨🇦 加拿大 | CAN
-  - 🇺🇸 美国 | USA 18
-  - 🇬🇧 英国 | GBR 4
-  - 🇬🇧 GB TROJAN-01 | FREE-NODES
-  - 🇺🇸 美国 | USA 22
-  - 🇭🇰 香港 | HKG 5
-  - 🇺🇸 美国 | USA 12
-  - 🇭🇰 香港 | HKG 6
+  - VLESS-AE-1
+  - VLESS-10
+  - VLESS-BY-1... 1
+  - 🇺🇸 美国 XEROX 2
+  - 🇰🇷 VLESS-KR-1
+  - VLESS-FI-1
+  - VLESS
+  - VLESS-BY-1... 2
+  - VLESS-SE-1
+  - VLESS-VN-1
+  - VLESS-LK-6
+  - 🇮🇳 VLESS-IN-1
+  - VLESS-BY-1
+  - VLESS-5
+  - 🇸🇬 VLESS-SG-3
+  - VLESS-SE-1... 1
+  - 🇸🇬 TROJAN-SG 1
+  - 🇷🇺 RU-159.194.246.98-0548
+  - 🇬🇧 GB TROJAN-08 | FREE-NODES
   - TROJAN
-  - 🇭🇰 香港 | HKG 4
-  - 🇲🇾 马来西亚 | MYS 2
-  - TROJAN-1
-  - 🇺🇸 US-157.254.38.210-2467
-  - 🇹🇼 TW-台湾-US-美国-IPV4
-  - 🇭🇰 HK-香港-IPV4-1B
-  - 🇹🇼 台湾3| RIPAOJIEDIAN
-  - 🇹🇼 TW-台湾-IPV4-1C
-  - 🇭🇰 HK-156.245.232.239-0303
-  - 🇹🇼 台湾4| RIPAOJIEDIAN-1B
-  - 🇲🇾 马来西亚2| RIPAOJIEDIAN
-  - 🇸🇬 新加坡2| RIPAOJIEDIAN
+  - 🇺🇸 US-157.254.38.210-0234
   - 🇺🇸 美国2| RIPAOJIEDIAN-1A
-  - OUTLINERELEASEDKEY 7
-  - 🇹🇼 台湾7| RIPAOJIEDIAN
-  - 🇹🇼 台湾9| RIPAOJIEDIAN
-  - 🇰🇷 韩国2| RIPAOJIEDIAN-1B
-  - 🇰🇷 韩国2| RIPAOJIEDIAN-1A
-  - 🇹🇼 台湾4| RIPAOJIEDIAN-1A
-  - VPSAVE 1
-  - CONFIGV2RAYNG
-  - VASL-BASHIM 1
-  - OUTLINERELEASEDKEY 3
-  - VASL-BASHIM
-  - OUTLINERELEASEDKEY 4
+  - 🇸🇬 新加坡| RIPAOJIEDIAN
+  - 🇬🇧 英国| RIPAOJIEDIAN
+  - 🇭🇰 香港| RIPAOJIEDIAN-1A
+  - 🇹🇼 台湾3| RIPAOJIEDIAN
+  - 🇩🇪 德国| RIPAOJIEDIAN
+  - 🇹🇼 TW-台湾-IPV4-1B
+  - 🇺🇸 美国| RIPAOJIEDIAN
+  - RELAY-141.193.213.21-1770
+  - RELAY-141.193.213.20-1746
+  - 🇺🇸 US-172.232.173.175-1783
+  - 🇭🇰 HK-156.245.232.239-5727
+  - 73 ONECLICKVPNKEYS
+  - 🇩🇪 DE HY2-16 | FREE-NODES
+  - 🇩🇪 DE HY2-43 | FREE-NODES
+  - 11 ONECLICKVPNKEYS-1B
   - OUTLINERELEASEDKEY 5
-  - 🇺🇸 US-173.244.56.6-0171
-  - 🇩🇪 SS-DE-1624
-  - 🇪🇸 ES-108.181.121.170-0247
-  - 🇩🇪 SS-DE-1622
-  - 🇩🇪 SS-DE-4959
-  - 🇬🇧 GB-141.98.101.179-0299
-  - 🇬🇧 GB-141.98.101.182-0300
-  - 🇺🇸 US-15.204.247.244-0267
-  - 🇩🇪 SS-DE-1608
-  - 🇬🇧 GB-141.98.101.181-0297
-  - SS-7
-  - 🇺🇸 US-173.244.56.9-0177
-  - 🇬🇧 GB-82.38.31.162-0251
-  - 🇺🇸 US-198.98.53.130-0291
-  - 🇳🇱 NL-109.201.152.181-0194
-  - 🇬🇧 GB-141.98.101.178-0298
-  - 🇯🇵 JP-84.247.155.196-0289
-  - 🇺🇸 US-38.91.107.188-0207
-  - 🇩🇪 DE SS-08 | FREE-NODES
-  - 🇺🇸 US-15.204.247.206-0294
-  - 🇺🇸 US-185.230.230.18-0162
-  - 🇯🇵 JP-168.138.205.100-0275
-  - 🇳🇱 NL-7|4.5MB S
-  - 🇬🇧 GB-82.38.31.213-0186
-  - 🇨🇦 CA-51.222.12.127-0343
-  - 🇩🇪 DE-57.129.113.16-0323
+  - 69 ONECLICKVPNKEYS
+  - 🇩🇪 德国 | DEU 1
+  - 96 ONECLICKVPNKEYS
+  - 🇵🇱 PL-3|3.7MB S
+  - 62 ONECLICKVPNKEYS-1A
+  - 9 ONECLICKVPNKEYS
+  - 15 ONECLICKVPNKEYS
+  - 66 ONECLICKVPNKEYS
+  - VPNBAZ
+  - VPSAVE 2
+  - VPSAVE
+  - CONFIGV2RAYNG-1B
+  - 🇷🇺 俄罗斯 | RUS 1
+  - VASL-BASHIM 1
+  - OUTLINERELEASEDKEY
+  - 🇦🇺 AU-1|1.0MB S
+  - 🇬🇧 英国 | GBR 1
+  - VASL-BASHIM
+  - 100 V2RAY-CONFIGS-POOLS
+  - OUTLINERELEASEDKEY 3
+  - OUTLINERELEASEDKEY 2
+  - 🇺🇸 US-43.110.53.59-0550
+  - 🇬🇧 GB-141.98.101.178-0263
+  - 🇬🇧 GB-82.38.31.162-0199
+  - 🇬🇧 GB-141.98.101.182-0264
+  - 🇯🇵 JP-84.247.155.196-0258
+  - 🇬🇧 GB-141.98.101.179-0262
+  - 🇬🇧 GB-141.98.101.181-0265
+  - 🇩🇪 SS-DE-1624... 2
+  - 🇺🇸 US-15.204.247.244-0216
+  - 🇪🇸 ES-108.181.121.170-0190
+  - 🇺🇸 US-198.98.53.130-0259
+  - 🇩🇪 SS-DE-1624... 1
+  - SS-14
+  - 🇳🇱 NL-109.201.152.181-0188
+  - 🇺🇸 US-173.244.56.9-0121
+  - 🇩🇪 DE-德国-IPV4
+  - 🇺🇸 US-173.244.56.6-5687
+  - 🇩🇪 DE SS-56 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.199-0215
+  - SS-ZA-1333
+  - 🇩🇪 DE SS-50 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.192-0138
+  - 🇺🇸 US-169.197.142.68-0176
+  - 🇬🇧 GB-82.38.31.190-0128
+  - 🇬🇧 GB-82.38.31.202-0147
+  - 🇨🇦 CA-51.222.136.236-0213
+  - CH-79.127.184.104-0208
+  - 🇩🇪 DE SS-52 | FREE-NODES
+  - 🇪🇸 ES-5.188.181.201-0251
+  - 🇺🇸 US-38.91.107.188-0136
+  - AE-151.241.19.29-0120
+  - 🇯🇵 JP-168.138.205.100-0231
+  - 🇬🇧 GB-82.110.60.9-0148
+  - 🇬🇧 GB-82.38.31.35-0197
+  - 🇬🇧 GB-94.156.250.148-0253
+  - 🇸🇬 SG-68.183.227.4-5681
+  - 🇬🇧 GB-146.70.61.37-5639
+  - 🇩🇪 DE SS-48 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.194-0131
+  - 🇺🇸 US-15.204.246.132-0228
+  - 🇬🇧 GB-82.38.31.216-0134
+  - 🇬🇧 GB-82.38.31.193-0164
+  - 🇬🇧 GB-82.38.31.189-0144
+  - 🇬🇧 GB-82.38.31.61-0205
+  - 🇸🇬 SG-149.88.106.74-0186
+  - 🇬🇧 GB-82.38.31.62-0206
+  - 🇺🇸 US-216.106.178.169-0175
   - 🇺🇸 SS-US-1620
-  - 🇬🇧 GB-185.176.206.9-0174
-  - 🇪🇸 ES-5.188.181.201-0279
-  - 🇬🇧 GB-82.38.31.219-0287
-  - 🇫🇷 FR-167.17.64.175-0260
-  - 🇺🇸 US-38.128.66.32-0201
-  - 🇬🇧 GB-82.38.31.194-0191
-  - AT-152.53.1.57-0274
-  - 🇩🇪 DE SS-11 | FREE-NODES
-  - 🇰🇷 KR-211.233.33.228-0302
-  - 🇩🇪 DE SS-03 | FREE-NODES
-  - SS-8
-  - 🇩🇪 DE SS-07 | FREE-NODES
-  - 🇬🇧 GB-142.202.51.22-0240
-  - 🇨🇦 CA-137.184.174.93-0242
-  - 🇺🇸 US-169.197.142.68-0170
-  - 🇺🇸 US-172.111.38.72-0232
-  - 🇺🇸 US-15.204.246.108-0272
-  - AE-151.241.19.36-0173
-  - 🇬🇧 GB-82.38.31.212-0179
-  - 🇩🇪 DE SS-09 | FREE-NODES
-  - 🇬🇧 GB-38.114.120.221-0248
-  - 🇬🇧 GB-82.38.31.48-0257
-  - 🇺🇸 US-15.204.233.41-0269
-  - 🇬🇧 GB-198.244.201.129-0255
-  - 🇩🇪 DE SS-10 | FREE-NODES
-  - 🇬🇧 GB-82.38.31.66-0252
-  - 🇪🇸 ES-5.188.181.201-0331
-  - 🇬🇧 GB-82.38.31.187-0204
-  - 🇺🇸 US-95.215.201.18-0210
-  - 🇬🇧 GB-82.38.31.199-0292
-  - 🇬🇧 GB-82.38.31.207-0223
-  - 🇺🇸 US-38.121.43.225-0168
-  - 🇺🇸 US-38.121.43.18-0189
+  - 🇬🇧 GB-38.114.120.221-0193
+  - 🇬🇧 GB-82.38.31.48-0202
+  - 🇩🇪 DE SS-47 | FREE-NODES
+  - 🇺🇸 US-167.88.63.99-0126
+  - 🇨🇦 CA-51.222.141.125-0230
+  - 🇬🇧 GB-82.38.31.179-0135
+  - 🇩🇪 DE SS-54 | FREE-NODES
+  - 🇩🇪 DE SS-53 | FREE-NODES
+  - 🇺🇸 US-138.199.42.68-0179
+  - 🇬🇧 GB-82.38.31.213-0145
+  - 🇬🇧 GB-82.38.31.184-0169
+  - 🇺🇸 US-38.91.100.39-0173
+  - 🇺🇸 US-38.22.17.129-0124
+  - 🇬🇧 GB-82.38.31.212-0167
+  - 🇳🇱 NL-193.29.139.147-0142
+  - 🇬🇧 GB-82.38.31.191-0151
+  - 🇯🇵 JP-168.138.205.100-0249
+  - 🇸🇬 SG-149.88.106.73-0183
+  - 🇸🇬 SG-149.88.107.47-0181
+  - 🇺🇸 US-193.151.160.9-0122
+  - 🇨🇦 CA-137.184.174.93-0187
+  - 🇬🇧 GB-82.38.31.178-0232
+  - 🇬🇧 GB-142.202.51.22-0219
+  - 🇫🇷 FR-167.17.64.27-0198
+  - 🇺🇸 US-23.150.152.38-0191
+  - CH-23.166.88.127-0214
+  - 🇺🇸 US-193.151.160.18-0117
+  - 🇺🇸 US-38.128.66.32-0209
+  - 🇬🇧 GB-82.38.31.214-0141
+  - 🇫🇷 FR-167.17.64.175-0195
+  - 🇬🇧 GB-185.176.206.9-0123
+  - 🇪🇸 ES-5.188.181.201-0237
+  - 🇩🇪 DE SS-49 | FREE-NODES
+  - 🇺🇸 US-193.151.163.18-0115
+  - 🇬🇧 GB-82.38.31.217-0137
+  - 🇺🇸 US-162.251.62.31-0159
+  - 🇬🇧 GB-198.244.201.129-0196
+  - 🇺🇸 US-149.40.57.138-0146
+  - 🇬🇧 GB-82.38.31.205-0155
+  - 🇫🇷 FR-167.17.64.22-0180
+  - 🇺🇸 US-45.86.51.18-0114
+  - 🇺🇸 US-185.230.230.18-0113
+  - 🇺🇸 US-15.204.246.108-0220
+  - CH-186.190.215.251-0172
   - 🇳🇱 SS-NL-1618
-  - 🇨🇦 SS-CA-1558
-  - 🇬🇧 GB-82.38.31.180-0181
-  - 🇬🇧 GB-82.38.31.214-0219
-  - 🇬🇧 GB-82.38.31.35-0258
-  - 🇺🇸 US-193.151.163.18-0164
-  - 🇪🇸 ES-5.188.181.201-0342
-  - 🇺🇸 US-45.86.51.18-0163
-  - 🇪🇸 ES-5.188.181.201-0282
-  - 🇳🇱 NL-193.29.139.223-0216
-  - 🇺🇸 US-15.204.247.124-0278
-  - 🇺🇸 US-149.40.57.138-0182
-  - 🇸🇬 SG-149.88.107.47-0239
-  - 🇺🇸 US-38.22.17.219-0224
-  - 🇺🇸 US-84.20.27.183-0165
-  - 🇺🇸 US-137.184.89.151-0262
-  - 🇬🇧 GB-82.38.31.208-0199
-  - 🇪🇸 ES-5.188.181.201-0317
-  - 🇬🇧 GB-82.38.31.184-0205
-  - 🇪🇸 ES-5.188.181.201-5255
-  - CH-23.166.88.127-0263
-  - 🇬🇧 GB-82.38.31.192-0226
-  - 🇨🇦 CA-51.222.141.125-0273
-  - 🇬🇧 GB-82.38.31.181-0222
-  - 🇺🇸 US-167.88.63.99-0176
-  - SE-138.199.55.243-0241
-  - 🇺🇸 US-216.106.178.169-0178
-  - 🇬🇧 GB-82.38.31.216-0203
-  - 🇺🇸 US-38.22.17.129-0169
-  - 🇳🇱 NL-193.29.139.198-0192
-  - 🇫🇷 FR-23.162.152.22-0234
-  - 🇬🇧 GB-82.38.31.202-0214
-  - 🇺🇸 US-38.91.100.39-0230
-  - 🇸🇬 SG-68.183.227.4-0246
-  - 🇬🇧 GB-82.38.31.62-0259
-  - 🇬🇧 GB-82.38.31.203-0187
+  - 🇺🇸 US-84.20.27.183-0116
+  - 🇺🇸 US-38.121.43.231-0129
+  - 🇬🇧 GB-178.83.185.156-0207
+  - 🇯🇵 SS-JP-1624
+  - 🇩🇪 DE SS-51 | FREE-NODES
+  - 🇺🇸 US-149.40.57.133-0178
+  - 🇬🇧 GB-82.38.31.203-0140
+  - 🇺🇸 US-172.111.36.123-0127
+  - 🇯🇵 JP-84.247.155.196-0257
+  - 🇬🇧 GB-82.38.31.208-0133
+  - 🇺🇸 US-149.40.57.134-0157
+  - AT-152.53.1.57-0224
+  - 🇨🇦 SS-CA-1546
+  - 🇬🇧 GB-82.38.31.46-0201
   - SS-IT-1597
-  - 🇬🇧 GB-94.156.250.148-0333
-  - 🇳🇱 NL-193.29.139.147-0228
-  - 🇬🇧 GB-82.38.31.217-0190
-  - 🇫🇷 FR-167.17.64.27-0250
-  - 🇬🇧 GB-82.38.31.191-0233
-  - 🇺🇸 US-138.197.89.234-0566
-  - 🇬🇧 GB-82.38.31.218-0277
-  - 🇺🇸 US-38.121.43.231-0175
-  - 🇸🇬 SG-149.88.107.74-0197
-  - 🇸🇬 SG-149.88.106.73-0238
-  - 🇫🇷 FR-172.99.189.142-0236
-  - CH-79.127.184.104-0283
-  - 🇬🇧 GB-82.38.31.179-0215
-  - 🇬🇧 GB-82.38.31.61-0256
-  - 🇫🇷 FR-38.109.228.110-0243
-  - 🇬🇧 GB-82.38.31.178-0326
-  - 🇨🇦 CA-51.222.136.236-0266
-  - 🇺🇸 US-149.40.57.133-0245
-  - 🇬🇧 GB-82.38.31.47-0261
-  - 🇫🇷 FR-167.17.64.22-0235
-  - 🇬🇧 GB-82.38.31.46-0253
-  - 🇯🇵 JP-84.247.155.196-0286
-  - 🇬🇧 GB-82.38.31.210-0206
-  - 🇬🇧 GB-198.244.202.215-0244
-  - SS-3
-  - 🇺🇸 US-15.204.246.132-0271
-  - 🇺🇸 US-172.111.36.123-0172
-  - 🇬🇧 GB-178.83.185.156-0254
-  - 🇳🇱 NL-193.29.139.168-0185
-  - AE-151.241.19.29-0180
-  - 🇬🇧 GB-82.38.31.189-0221
-  - 🇩🇪 DE SS-05 | FREE-NODES
-  - 🇩🇪 DE SS-12 | FREE-NODES
-  - 🇷🇺 RU-130.49.189.158-0296
-  - 🇪🇸 ES-5.188.181.201-0288
-  - 🇩🇪 DE SS-04 | FREE-NODES
-  - 🇪🇸 ES-5.188.181.201-0314
-  - 🇺🇸 US-193.151.160.18-0167
-  - 🇬🇧 GB-82.38.31.205-0183
-  - 🇬🇧 GB-82.110.60.9-0218
-  - 🇬🇧 GB-146.70.61.37-0310
-  - 🇪🇸 ES-5.188.181.201-0330
-  - 🇬🇧 GB-82.38.31.206-0213
-  - 🇩🇪 DE SS-06 | FREE-NODES
-  - 🇬🇧 GB-82.38.31.190-0217
-  - 🇺🇸 US-162.251.62.31-0229
-  - 🇬🇧 GB-82.38.31.186-0188
-  - 🇯🇵 JP-168.138.205.100-0270
-  - 🇸🇬 SG-149.88.106.74-0237
-  - CH-186.190.215.251-0227
-  - 🇺🇸 US-23.150.152.38-0225
-  - 🇬🇧 GB-82.38.31.193-0231
-  - 🇬🇧 GB-82.38.31.49-0249
-  - 🇺🇸 US-149.40.57.134-0193
-  - 🇺🇸 US-193.151.160.9-0166
-  - 🇬🇧 GB-82.38.31.176-0280
-  - 🇪🇸 ES-5.188.181.201-0281
+  - 🇬🇧 GB-82.38.31.186-0132
+  - SE-138.199.55.243-0182
+  - AE-151.241.19.36-0130
+  - 🇫🇷 FR-38.109.228.110-0184
+  - 🇺🇸 US-38.121.43.225-0118
+  - 🇬🇧 GB-82.38.31.180-0139
+  - 🇬🇧 GB-82.38.31.207-0165
+  - 🇬🇧 GB-82.38.31.49-0204
+  - 🇺🇸 US-15.204.233.41-0218
+  - 🇬🇧 GB-82.38.31.206-0149
+  - 🇬🇧 GB-82.38.31.66-0200
+  - 🇫🇷 FR-172.99.189.142-0194
+  - 🇨🇦 SS-CA-1559... 1
+  - 🇺🇸 US-137.184.89.151-0210
+  - 🇳🇱 NL-193.29.139.168-0150
+  - 🇬🇧 GB-82.38.31.47-0203
+  - 🇺🇸 US-172.111.38.72-0185
+  - 🇳🇱 NL-193.29.139.198-0168
+  - 🇬🇧 GB-198.244.202.215-0192
+  - 🇬🇧 GB-82.38.31.187-0125
+  - SS
+  - 🇩🇪 DE SS-55 | FREE-NODES
+  - 🇺🇸 US-95.215.201.18-0112
+  - 🇺🇸 US-138.197.89.234-0242
+  - 🇸🇬 SG-149.88.107.74-0174
+  - 🇩🇪 SS-DE-1592
+  - 🇨🇦 CA-51.222.12.127-0225
+  - 🇬🇧 GB-82.38.31.210-0272
+  - 🇺🇸 US-38.22.17.219-0170
+  - 🇺🇸 US-38.121.43.18-0119
+  - 🇫🇷 FR-23.162.152.22-0177
+  - 🇬🇧 GB-82.38.31.181-0143
+  - T LM N L KMM
 - name: 🔯 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
@@ -2283,242 +1997,221 @@ proxy-groups:
   - 🚀 自动选择
   - 🔯 故障转移
   - DIRECT
-  - 🇹🇼 台湾6| RIPAOJIEDIAN
-  - 🇸🇬 VLESS-SG-7... 1
-  - 🇲🇾 马来西亚| RIPAOJIEDIAN
-  - 🇰🇷 韩国| RIPAOJIEDIAN-1A
-  - 🇨🇭 瑞士
-  - 🇹🇼 台湾5| RIPAOJIEDIAN-1A
-  - 🇭🇰 香港| RIPAOJIEDIAN-1A
-  - 🇹🇼 台湾8| RIPAOJIEDIAN
-  - 🇪🇪 爱沙尼亚
-  - 🇹🇼 台湾1| RIPAOJIEDIAN
-  - 🇸🇪 瑞典
-  - 🇸🇨 塞舌尔 2
-  - 🇳🇱 VLESS-NL-1... 9
-  - VLESS-BY-1
-  - VLESS-1
-  - VLESS-FI-1
-  - VLESS-SE-1... 1
-  - VLESS-BY-1... 2
-  - VLESS-3
-  - VLESS-4
-  - 🇩🇪 VLESS-DE-1... 9
-  - 🇫🇷 VLESS-FR-1
-  - VLESS-AE-1
-  - VLESS-SE-1
-  - VLESS-AE-1... 1
-  - VLESS-VN-1... 1
-  - 🇰🇷 VLESS-KR-1
-  - VLESS-LK-6
-  - VLESS-BY-1... 1
-  - 🇸🇬 VLESS-SG-3
-  - 🇹🇼 台湾 | TWN
-  - 🇺🇸 美国 | USA
-  - 🇺🇸 美国 | USA 10
-  - 🇭🇰 HK TROJAN-02 | FREE-NODES
-  - 🇹🇼 台湾 | TWN 2
-  - 🇭🇰 香港 | HKG 3
-  - 🇬🇧 英国 | GBR
-  - 🇲🇾 马来西亚 | MYS
+  - 🇷🇺 RU VLESS-26 | FREE-NODES
+  - 欧盟
+  - 🇺🇸 US VLESS-31 | FREE-NODES
+  - 🇩🇪 DE VLESS-09 | FREE-NODES
+  - 🇫🇷 FR VLESS-12 | FREE-NODES
+  - 🇩🇪 DE VLESS-23 | FREE-NODES
+  - 🇫🇷 FR VLESS-03 | FREE-NODES
+  - 🇸🇬 VLESS-SG-7
+  - 未知 VLESS-02 | FREE-NODES
+  - 🇺🇸 美国 XEROX
+  - 🇺🇸 US VLESS-33 | FREE-NODES
+  - 🇯🇵 JP VLESS-27 | FREE-NODES
+  - 🇺🇸 美国
+  - 🇳🇱 VLESS-NL-1... 4
   - 🇺🇸 美国 | USA 11
-  - 🇲🇾 马来西亚 | MYS 5
-  - 🇲🇾 马来西亚 | MYS 3
-  - 🇭🇰 香港 | HKG 7
-  - 🇬🇧 英国 | GBR 2
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇺🇸 美国 | USA 4
-  - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 21
-  - 🇨🇦 加拿大 | CAN
-  - 🇺🇸 美国 | USA 18
-  - 🇬🇧 英国 | GBR 4
-  - 🇬🇧 GB TROJAN-01 | FREE-NODES
-  - 🇺🇸 美国 | USA 22
-  - 🇭🇰 香港 | HKG 5
-  - 🇺🇸 美国 | USA 12
-  - 🇭🇰 香港 | HKG 6
+  - VLESS-AE-1
+  - VLESS-10
+  - VLESS-BY-1... 1
+  - 🇺🇸 美国 XEROX 2
+  - 🇰🇷 VLESS-KR-1
+  - VLESS-FI-1
+  - VLESS
+  - VLESS-BY-1... 2
+  - VLESS-SE-1
+  - VLESS-VN-1
+  - VLESS-LK-6
+  - 🇮🇳 VLESS-IN-1
+  - VLESS-BY-1
+  - VLESS-5
+  - 🇸🇬 VLESS-SG-3
+  - VLESS-SE-1... 1
+  - 🇸🇬 TROJAN-SG 1
+  - 🇷🇺 RU-159.194.246.98-0548
+  - 🇬🇧 GB TROJAN-08 | FREE-NODES
   - TROJAN
-  - 🇭🇰 香港 | HKG 4
-  - 🇲🇾 马来西亚 | MYS 2
-  - TROJAN-1
-  - 🇺🇸 US-157.254.38.210-2467
-  - 🇹🇼 TW-台湾-US-美国-IPV4
-  - 🇭🇰 HK-香港-IPV4-1B
-  - 🇹🇼 台湾3| RIPAOJIEDIAN
-  - 🇹🇼 TW-台湾-IPV4-1C
-  - 🇭🇰 HK-156.245.232.239-0303
-  - 🇹🇼 台湾4| RIPAOJIEDIAN-1B
-  - 🇲🇾 马来西亚2| RIPAOJIEDIAN
-  - 🇸🇬 新加坡2| RIPAOJIEDIAN
+  - 🇺🇸 US-157.254.38.210-0234
   - 🇺🇸 美国2| RIPAOJIEDIAN-1A
-  - OUTLINERELEASEDKEY 7
-  - 🇹🇼 台湾7| RIPAOJIEDIAN
-  - 🇹🇼 台湾9| RIPAOJIEDIAN
-  - 🇰🇷 韩国2| RIPAOJIEDIAN-1B
-  - 🇰🇷 韩国2| RIPAOJIEDIAN-1A
-  - 🇹🇼 台湾4| RIPAOJIEDIAN-1A
-  - VPSAVE 1
-  - CONFIGV2RAYNG
-  - VASL-BASHIM 1
-  - OUTLINERELEASEDKEY 3
-  - VASL-BASHIM
-  - OUTLINERELEASEDKEY 4
+  - 🇸🇬 新加坡| RIPAOJIEDIAN
+  - 🇬🇧 英国| RIPAOJIEDIAN
+  - 🇭🇰 香港| RIPAOJIEDIAN-1A
+  - 🇹🇼 台湾3| RIPAOJIEDIAN
+  - 🇩🇪 德国| RIPAOJIEDIAN
+  - 🇹🇼 TW-台湾-IPV4-1B
+  - 🇺🇸 美国| RIPAOJIEDIAN
+  - RELAY-141.193.213.21-1770
+  - RELAY-141.193.213.20-1746
+  - 🇺🇸 US-172.232.173.175-1783
+  - 🇭🇰 HK-156.245.232.239-5727
+  - 73 ONECLICKVPNKEYS
+  - 🇩🇪 DE HY2-16 | FREE-NODES
+  - 🇩🇪 DE HY2-43 | FREE-NODES
+  - 11 ONECLICKVPNKEYS-1B
   - OUTLINERELEASEDKEY 5
-  - 🇺🇸 US-173.244.56.6-0171
-  - 🇩🇪 SS-DE-1624
-  - 🇪🇸 ES-108.181.121.170-0247
-  - 🇩🇪 SS-DE-1622
-  - 🇩🇪 SS-DE-4959
-  - 🇬🇧 GB-141.98.101.179-0299
-  - 🇬🇧 GB-141.98.101.182-0300
-  - 🇺🇸 US-15.204.247.244-0267
-  - 🇩🇪 SS-DE-1608
-  - 🇬🇧 GB-141.98.101.181-0297
-  - SS-7
-  - 🇺🇸 US-173.244.56.9-0177
-  - 🇬🇧 GB-82.38.31.162-0251
-  - 🇺🇸 US-198.98.53.130-0291
-  - 🇳🇱 NL-109.201.152.181-0194
-  - 🇬🇧 GB-141.98.101.178-0298
-  - 🇯🇵 JP-84.247.155.196-0289
-  - 🇺🇸 US-38.91.107.188-0207
-  - 🇩🇪 DE SS-08 | FREE-NODES
-  - 🇺🇸 US-15.204.247.206-0294
-  - 🇺🇸 US-185.230.230.18-0162
-  - 🇯🇵 JP-168.138.205.100-0275
-  - 🇳🇱 NL-7|4.5MB S
-  - 🇬🇧 GB-82.38.31.213-0186
-  - 🇨🇦 CA-51.222.12.127-0343
-  - 🇩🇪 DE-57.129.113.16-0323
+  - 69 ONECLICKVPNKEYS
+  - 🇩🇪 德国 | DEU 1
+  - 96 ONECLICKVPNKEYS
+  - 🇵🇱 PL-3|3.7MB S
+  - 62 ONECLICKVPNKEYS-1A
+  - 9 ONECLICKVPNKEYS
+  - 15 ONECLICKVPNKEYS
+  - 66 ONECLICKVPNKEYS
+  - VPNBAZ
+  - VPSAVE 2
+  - VPSAVE
+  - CONFIGV2RAYNG-1B
+  - 🇷🇺 俄罗斯 | RUS 1
+  - VASL-BASHIM 1
+  - OUTLINERELEASEDKEY
+  - 🇦🇺 AU-1|1.0MB S
+  - 🇬🇧 英国 | GBR 1
+  - VASL-BASHIM
+  - 100 V2RAY-CONFIGS-POOLS
+  - OUTLINERELEASEDKEY 3
+  - OUTLINERELEASEDKEY 2
+  - 🇺🇸 US-43.110.53.59-0550
+  - 🇬🇧 GB-141.98.101.178-0263
+  - 🇬🇧 GB-82.38.31.162-0199
+  - 🇬🇧 GB-141.98.101.182-0264
+  - 🇯🇵 JP-84.247.155.196-0258
+  - 🇬🇧 GB-141.98.101.179-0262
+  - 🇬🇧 GB-141.98.101.181-0265
+  - 🇩🇪 SS-DE-1624... 2
+  - 🇺🇸 US-15.204.247.244-0216
+  - 🇪🇸 ES-108.181.121.170-0190
+  - 🇺🇸 US-198.98.53.130-0259
+  - 🇩🇪 SS-DE-1624... 1
+  - SS-14
+  - 🇳🇱 NL-109.201.152.181-0188
+  - 🇺🇸 US-173.244.56.9-0121
+  - 🇩🇪 DE-德国-IPV4
+  - 🇺🇸 US-173.244.56.6-5687
+  - 🇩🇪 DE SS-56 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.199-0215
+  - SS-ZA-1333
+  - 🇩🇪 DE SS-50 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.192-0138
+  - 🇺🇸 US-169.197.142.68-0176
+  - 🇬🇧 GB-82.38.31.190-0128
+  - 🇬🇧 GB-82.38.31.202-0147
+  - 🇨🇦 CA-51.222.136.236-0213
+  - CH-79.127.184.104-0208
+  - 🇩🇪 DE SS-52 | FREE-NODES
+  - 🇪🇸 ES-5.188.181.201-0251
+  - 🇺🇸 US-38.91.107.188-0136
+  - AE-151.241.19.29-0120
+  - 🇯🇵 JP-168.138.205.100-0231
+  - 🇬🇧 GB-82.110.60.9-0148
+  - 🇬🇧 GB-82.38.31.35-0197
+  - 🇬🇧 GB-94.156.250.148-0253
+  - 🇸🇬 SG-68.183.227.4-5681
+  - 🇬🇧 GB-146.70.61.37-5639
+  - 🇩🇪 DE SS-48 | FREE-NODES
+  - 🇬🇧 GB-82.38.31.194-0131
+  - 🇺🇸 US-15.204.246.132-0228
+  - 🇬🇧 GB-82.38.31.216-0134
+  - 🇬🇧 GB-82.38.31.193-0164
+  - 🇬🇧 GB-82.38.31.189-0144
+  - 🇬🇧 GB-82.38.31.61-0205
+  - 🇸🇬 SG-149.88.106.74-0186
+  - 🇬🇧 GB-82.38.31.62-0206
+  - 🇺🇸 US-216.106.178.169-0175
   - 🇺🇸 SS-US-1620
-  - 🇬🇧 GB-185.176.206.9-0174
-  - 🇪🇸 ES-5.188.181.201-0279
-  - 🇬🇧 GB-82.38.31.219-0287
-  - 🇫🇷 FR-167.17.64.175-0260
-  - 🇺🇸 US-38.128.66.32-0201
-  - 🇬🇧 GB-82.38.31.194-0191
-  - AT-152.53.1.57-0274
-  - 🇩🇪 DE SS-11 | FREE-NODES
-  - 🇰🇷 KR-211.233.33.228-0302
-  - 🇩🇪 DE SS-03 | FREE-NODES
-  - SS-8
-  - 🇩🇪 DE SS-07 | FREE-NODES
-  - 🇬🇧 GB-142.202.51.22-0240
-  - 🇨🇦 CA-137.184.174.93-0242
-  - 🇺🇸 US-169.197.142.68-0170
-  - 🇺🇸 US-172.111.38.72-0232
-  - 🇺🇸 US-15.204.246.108-0272
-  - AE-151.241.19.36-0173
-  - 🇬🇧 GB-82.38.31.212-0179
-  - 🇩🇪 DE SS-09 | FREE-NODES
-  - 🇬🇧 GB-38.114.120.221-0248
-  - 🇬🇧 GB-82.38.31.48-0257
-  - 🇺🇸 US-15.204.233.41-0269
-  - 🇬🇧 GB-198.244.201.129-0255
-  - 🇩🇪 DE SS-10 | FREE-NODES
-  - 🇬🇧 GB-82.38.31.66-0252
-  - 🇪🇸 ES-5.188.181.201-0331
-  - 🇬🇧 GB-82.38.31.187-0204
-  - 🇺🇸 US-95.215.201.18-0210
-  - 🇬🇧 GB-82.38.31.199-0292
-  - 🇬🇧 GB-82.38.31.207-0223
-  - 🇺🇸 US-38.121.43.225-0168
-  - 🇺🇸 US-38.121.43.18-0189
+  - 🇬🇧 GB-38.114.120.221-0193
+  - 🇬🇧 GB-82.38.31.48-0202
+  - 🇩🇪 DE SS-47 | FREE-NODES
+  - 🇺🇸 US-167.88.63.99-0126
+  - 🇨🇦 CA-51.222.141.125-0230
+  - 🇬🇧 GB-82.38.31.179-0135
+  - 🇩🇪 DE SS-54 | FREE-NODES
+  - 🇩🇪 DE SS-53 | FREE-NODES
+  - 🇺🇸 US-138.199.42.68-0179
+  - 🇬🇧 GB-82.38.31.213-0145
+  - 🇬🇧 GB-82.38.31.184-0169
+  - 🇺🇸 US-38.91.100.39-0173
+  - 🇺🇸 US-38.22.17.129-0124
+  - 🇬🇧 GB-82.38.31.212-0167
+  - 🇳🇱 NL-193.29.139.147-0142
+  - 🇬🇧 GB-82.38.31.191-0151
+  - 🇯🇵 JP-168.138.205.100-0249
+  - 🇸🇬 SG-149.88.106.73-0183
+  - 🇸🇬 SG-149.88.107.47-0181
+  - 🇺🇸 US-193.151.160.9-0122
+  - 🇨🇦 CA-137.184.174.93-0187
+  - 🇬🇧 GB-82.38.31.178-0232
+  - 🇬🇧 GB-142.202.51.22-0219
+  - 🇫🇷 FR-167.17.64.27-0198
+  - 🇺🇸 US-23.150.152.38-0191
+  - CH-23.166.88.127-0214
+  - 🇺🇸 US-193.151.160.18-0117
+  - 🇺🇸 US-38.128.66.32-0209
+  - 🇬🇧 GB-82.38.31.214-0141
+  - 🇫🇷 FR-167.17.64.175-0195
+  - 🇬🇧 GB-185.176.206.9-0123
+  - 🇪🇸 ES-5.188.181.201-0237
+  - 🇩🇪 DE SS-49 | FREE-NODES
+  - 🇺🇸 US-193.151.163.18-0115
+  - 🇬🇧 GB-82.38.31.217-0137
+  - 🇺🇸 US-162.251.62.31-0159
+  - 🇬🇧 GB-198.244.201.129-0196
+  - 🇺🇸 US-149.40.57.138-0146
+  - 🇬🇧 GB-82.38.31.205-0155
+  - 🇫🇷 FR-167.17.64.22-0180
+  - 🇺🇸 US-45.86.51.18-0114
+  - 🇺🇸 US-185.230.230.18-0113
+  - 🇺🇸 US-15.204.246.108-0220
+  - CH-186.190.215.251-0172
   - 🇳🇱 SS-NL-1618
-  - 🇨🇦 SS-CA-1558
-  - 🇬🇧 GB-82.38.31.180-0181
-  - 🇬🇧 GB-82.38.31.214-0219
-  - 🇬🇧 GB-82.38.31.35-0258
-  - 🇺🇸 US-193.151.163.18-0164
-  - 🇪🇸 ES-5.188.181.201-0342
-  - 🇺🇸 US-45.86.51.18-0163
-  - 🇪🇸 ES-5.188.181.201-0282
-  - 🇳🇱 NL-193.29.139.223-0216
-  - 🇺🇸 US-15.204.247.124-0278
-  - 🇺🇸 US-149.40.57.138-0182
-  - 🇸🇬 SG-149.88.107.47-0239
-  - 🇺🇸 US-38.22.17.219-0224
-  - 🇺🇸 US-84.20.27.183-0165
-  - 🇺🇸 US-137.184.89.151-0262
-  - 🇬🇧 GB-82.38.31.208-0199
-  - 🇪🇸 ES-5.188.181.201-0317
-  - 🇬🇧 GB-82.38.31.184-0205
-  - 🇪🇸 ES-5.188.181.201-5255
-  - CH-23.166.88.127-0263
-  - 🇬🇧 GB-82.38.31.192-0226
-  - 🇨🇦 CA-51.222.141.125-0273
-  - 🇬🇧 GB-82.38.31.181-0222
-  - 🇺🇸 US-167.88.63.99-0176
-  - SE-138.199.55.243-0241
-  - 🇺🇸 US-216.106.178.169-0178
-  - 🇬🇧 GB-82.38.31.216-0203
-  - 🇺🇸 US-38.22.17.129-0169
-  - 🇳🇱 NL-193.29.139.198-0192
-  - 🇫🇷 FR-23.162.152.22-0234
-  - 🇬🇧 GB-82.38.31.202-0214
-  - 🇺🇸 US-38.91.100.39-0230
-  - 🇸🇬 SG-68.183.227.4-0246
-  - 🇬🇧 GB-82.38.31.62-0259
-  - 🇬🇧 GB-82.38.31.203-0187
+  - 🇺🇸 US-84.20.27.183-0116
+  - 🇺🇸 US-38.121.43.231-0129
+  - 🇬🇧 GB-178.83.185.156-0207
+  - 🇯🇵 SS-JP-1624
+  - 🇩🇪 DE SS-51 | FREE-NODES
+  - 🇺🇸 US-149.40.57.133-0178
+  - 🇬🇧 GB-82.38.31.203-0140
+  - 🇺🇸 US-172.111.36.123-0127
+  - 🇯🇵 JP-84.247.155.196-0257
+  - 🇬🇧 GB-82.38.31.208-0133
+  - 🇺🇸 US-149.40.57.134-0157
+  - AT-152.53.1.57-0224
+  - 🇨🇦 SS-CA-1546
+  - 🇬🇧 GB-82.38.31.46-0201
   - SS-IT-1597
-  - 🇬🇧 GB-94.156.250.148-0333
-  - 🇳🇱 NL-193.29.139.147-0228
-  - 🇬🇧 GB-82.38.31.217-0190
-  - 🇫🇷 FR-167.17.64.27-0250
-  - 🇬🇧 GB-82.38.31.191-0233
-  - 🇺🇸 US-138.197.89.234-0566
-  - 🇬🇧 GB-82.38.31.218-0277
-  - 🇺🇸 US-38.121.43.231-0175
-  - 🇸🇬 SG-149.88.107.74-0197
-  - 🇸🇬 SG-149.88.106.73-0238
-  - 🇫🇷 FR-172.99.189.142-0236
-  - CH-79.127.184.104-0283
-  - 🇬🇧 GB-82.38.31.179-0215
-  - 🇬🇧 GB-82.38.31.61-0256
-  - 🇫🇷 FR-38.109.228.110-0243
-  - 🇬🇧 GB-82.38.31.178-0326
-  - 🇨🇦 CA-51.222.136.236-0266
-  - 🇺🇸 US-149.40.57.133-0245
-  - 🇬🇧 GB-82.38.31.47-0261
-  - 🇫🇷 FR-167.17.64.22-0235
-  - 🇬🇧 GB-82.38.31.46-0253
-  - 🇯🇵 JP-84.247.155.196-0286
-  - 🇬🇧 GB-82.38.31.210-0206
-  - 🇬🇧 GB-198.244.202.215-0244
-  - SS-3
-  - 🇺🇸 US-15.204.246.132-0271
-  - 🇺🇸 US-172.111.36.123-0172
-  - 🇬🇧 GB-178.83.185.156-0254
-  - 🇳🇱 NL-193.29.139.168-0185
-  - AE-151.241.19.29-0180
-  - 🇬🇧 GB-82.38.31.189-0221
-  - 🇩🇪 DE SS-05 | FREE-NODES
-  - 🇩🇪 DE SS-12 | FREE-NODES
-  - 🇷🇺 RU-130.49.189.158-0296
-  - 🇪🇸 ES-5.188.181.201-0288
-  - 🇩🇪 DE SS-04 | FREE-NODES
-  - 🇪🇸 ES-5.188.181.201-0314
-  - 🇺🇸 US-193.151.160.18-0167
-  - 🇬🇧 GB-82.38.31.205-0183
-  - 🇬🇧 GB-82.110.60.9-0218
-  - 🇬🇧 GB-146.70.61.37-0310
-  - 🇪🇸 ES-5.188.181.201-0330
-  - 🇬🇧 GB-82.38.31.206-0213
-  - 🇩🇪 DE SS-06 | FREE-NODES
-  - 🇬🇧 GB-82.38.31.190-0217
-  - 🇺🇸 US-162.251.62.31-0229
-  - 🇬🇧 GB-82.38.31.186-0188
-  - 🇯🇵 JP-168.138.205.100-0270
-  - 🇸🇬 SG-149.88.106.74-0237
-  - CH-186.190.215.251-0227
-  - 🇺🇸 US-23.150.152.38-0225
-  - 🇬🇧 GB-82.38.31.193-0231
-  - 🇬🇧 GB-82.38.31.49-0249
-  - 🇺🇸 US-149.40.57.134-0193
-  - 🇺🇸 US-193.151.160.9-0166
-  - 🇬🇧 GB-82.38.31.176-0280
-  - 🇪🇸 ES-5.188.181.201-0281
+  - 🇬🇧 GB-82.38.31.186-0132
+  - SE-138.199.55.243-0182
+  - AE-151.241.19.36-0130
+  - 🇫🇷 FR-38.109.228.110-0184
+  - 🇺🇸 US-38.121.43.225-0118
+  - 🇬🇧 GB-82.38.31.180-0139
+  - 🇬🇧 GB-82.38.31.207-0165
+  - 🇬🇧 GB-82.38.31.49-0204
+  - 🇺🇸 US-15.204.233.41-0218
+  - 🇬🇧 GB-82.38.31.206-0149
+  - 🇬🇧 GB-82.38.31.66-0200
+  - 🇫🇷 FR-172.99.189.142-0194
+  - 🇨🇦 SS-CA-1559... 1
+  - 🇺🇸 US-137.184.89.151-0210
+  - 🇳🇱 NL-193.29.139.168-0150
+  - 🇬🇧 GB-82.38.31.47-0203
+  - 🇺🇸 US-172.111.38.72-0185
+  - 🇳🇱 NL-193.29.139.198-0168
+  - 🇬🇧 GB-198.244.202.215-0192
+  - 🇬🇧 GB-82.38.31.187-0125
+  - SS
+  - 🇩🇪 DE SS-55 | FREE-NODES
+  - 🇺🇸 US-95.215.201.18-0112
+  - 🇺🇸 US-138.197.89.234-0242
+  - 🇸🇬 SG-149.88.107.74-0174
+  - 🇩🇪 SS-DE-1592
+  - 🇨🇦 CA-51.222.12.127-0225
+  - 🇬🇧 GB-82.38.31.210-0272
+  - 🇺🇸 US-38.22.17.219-0170
+  - 🇺🇸 US-38.121.43.18-0119
+  - 🇫🇷 FR-23.162.152.22-0177
+  - 🇬🇧 GB-82.38.31.181-0143
+  - T LM N L KMM
 rules:
 - GEOIP,CN,DIRECT
 - MATCH,🚀 自动选择
